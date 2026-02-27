@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap Blog</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      /* Custom Styling */
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+
+      /* Sticky Navbar */
+      .navbar {
+        background-color: #ffebcd;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .nav-item:hover {
+        background-color: #f0f8ff;
+        border-radius: 10px;
+        transition: 0.3s;
+      }
+
+      /* Blog Section */
+      .blog-post {
+        transition: transform 0.3s ease-in-out;
+      }
+
+      .blog-post:hover {
+        transform: scale(1.02);
+      }
+
+      .blog-post img {
+        border-radius: 10px;
+        transition: 0.3s;
+      }
+
+      .blog-post img:hover {
+        transform: scale(1.1);
+        box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">My Blog</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item px-3"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item px-3">
+              <a class="nav-link" href="#">Contact Us</a>
+            </li>
+            <li class="nav-item px-3">
+              <a class="nav-link" href="#">Favorite Team</a>
+            </li>
+            <li class="nav-item px-3">
+              <a class="nav-link" href="#">Suggestions</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Blog Container -->
+    <div class="container my-5">
+      <div class="row g-4">
+        <!-- Blog Post 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card blog-post">
+            <img src="v.jpg" class="card-img-top" alt="Virat Kohli" />
+            <div class="card-body">
+              <h5 class="card-title">Virat Kohli - The King of Cricket</h5>
+              <p class="card-text">
+                Virat Kohli is one of the greatest cricketers in the world. His
+                aggressive batting style and leadership skills make him an icon.
+              </p>
+            </div>
+            <img src="cup.jpg" class="card-img-bottom" alt="World Cup" />
+          </div>
+        </div>
+
+        <!-- Blog Post 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card blog-post">
+            <img src="f.jpg" class="card-img-top" alt="Famous Cricketer" />
+            <div class="card-body">
+              <h5 class="card-title">Famous Cricketers in the World</h5>
+              <p class="card-text">
+                From Sachin Tendulkar to MS Dhoni, cricket has seen legendary
+                players. Their contributions have shaped the sport forever.
+              </p>
+            </div>
+            <img src="r.jpg" class="card-img-bottom" alt="Trophy" />
+          </div>
+        </div>
+
+        <!-- Blog Post 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card blog-post">
+            <img src="c.jpg" class="card-img-top" alt="Indian Cricket Team" />
+            <div class="card-body">
+              <h5 class="card-title">Indian Cricket Team's Journey</h5>
+              <p class="card-text">
+                The Indian Cricket Team has achieved numerous milestones,
+                including winning multiple ICC trophies and producing
+                world-class players.
+              </p>
+            </div>
+            <img src="cu.jpg" class="card-img-bottom" alt="Cricket Victory" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS (Required for Responsive Navbar) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
